@@ -1,3 +1,19 @@
 body {
-    background-color: skyblue;
+    background-color: #42add1;
+}
+
+body {
+    font-family: "Arial", sans-serif;
+    color: #2c3e50;
+}
+
+.navbar {
+    font-family: "Arial", sans-serif;
+    font-weight: bold;
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
 }
